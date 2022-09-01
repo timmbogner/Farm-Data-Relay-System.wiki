@@ -1,6 +1,7 @@
 # (Title of Your Project)
-## Data: (FDRS DataReading type(s) used in your project)
+## Data: (FDRS DataReading types used in your project)
 ### By: (Your Name)
+####(Website or contact info)
 ### Hardware Overview
 | Device Role | Device Hardware |
 | ------------- | ------------- |
