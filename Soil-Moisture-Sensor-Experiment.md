@@ -4,7 +4,7 @@
 ### Hardware Overview
 | Device Role | Device Hardware |
 | ------------- | ------------- |
-| Front-end  | Node-RED |
+| Front-end  | Node-RED on Windows 10 |
 | UART Gateway  | ESP32-DevKitC-32D |
 | #21 Capacitive Soil v2.0 | Wemos D1 Mini 8266 and LiPo Battery |
 | #22 Capacitive Soil v1.2 | Wemos D1 Mini 8266 and LiPo Battery  |
